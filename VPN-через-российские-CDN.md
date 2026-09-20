@@ -43,4 +43,8 @@ https://www.reg.ru/domain/new/
 - Почтовый индекс
 - Адрес проживания
 
+## Аккаунт Yandex Cloud
+
+https://console.yandex.cloud/
+
 
