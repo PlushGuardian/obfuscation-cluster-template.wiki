@@ -55,4 +55,6 @@ https://www.reg.ru/domain/new/
 
 https://console.yandex.cloud/
 
+## HTML-файл для сайта
 
+Можно создать с помощью нейросетей.
