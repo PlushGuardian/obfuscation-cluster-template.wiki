@@ -62,4 +62,6 @@ https://console.yandex.cloud/
 
 ## Ubuntu terminal
 
+Чтобы общаться с нашим VPS
+
 # Connect to your VPS from Ubuntu terminal
