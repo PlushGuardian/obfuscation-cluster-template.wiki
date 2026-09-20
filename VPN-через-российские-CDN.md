@@ -59,3 +59,5 @@ https://console.yandex.cloud/
 ## HTML-файл для сайта
 
 Можно создать с помощью нейросетей.
+
+# Connect to your VPS from Ubuntu terminal
