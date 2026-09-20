@@ -65,3 +65,13 @@ https://console.yandex.cloud/
 Чтобы общаться с нашим VPS
 
 # Connect to your VPS from Ubuntu terminal
+
+Open the terminal application on your Linux desktop.
+Type the following command:
+
+ssh username@VPS_IP_address<br>
+
+The default username is usually root, which is the administrator account.
+
+Example
+ssh root@192.168.1.5
