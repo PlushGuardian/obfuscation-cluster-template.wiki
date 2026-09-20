@@ -45,6 +45,8 @@ https://www.reg.ru/domain/new/
 
 ## CDN-сервис
 
+Можно использовать практически любой CDN-сервис, но не все сервисы работают стабильно.
+
 ### Аккаунт Yandex Cloud
 
 https://console.yandex.cloud/
