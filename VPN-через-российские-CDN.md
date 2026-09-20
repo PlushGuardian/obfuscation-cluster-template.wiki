@@ -60,4 +60,6 @@ https://console.yandex.cloud/
 
 Можно создать с помощью нейросетей.
 
+## Ubuntu terminal
+
 # Connect to your VPS from Ubuntu terminal
