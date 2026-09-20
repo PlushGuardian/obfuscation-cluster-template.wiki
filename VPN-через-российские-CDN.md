@@ -69,7 +69,7 @@ https://console.yandex.cloud/
 Open the terminal application on your Linux desktop.
 Type the following command:
 
-<br>ssh username@VPS_IP_address<br>
+<b>ssh username@VPS_IP_address<b>
 
 The default username is usually root, which is the administrator account.
 
