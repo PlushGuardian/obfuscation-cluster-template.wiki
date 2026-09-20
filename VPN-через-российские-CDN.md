@@ -74,4 +74,5 @@ Type the following command:
 The default username is usually root, which is the administrator account.
 
 Example
+
 **ssh root@192.168.1.5**
