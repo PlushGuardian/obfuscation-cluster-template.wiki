@@ -14,7 +14,7 @@ https://github.com/ServerTechnologies/proxy-via-russian-cdn
 - Какой-нибудь HTML-документ для сайта. Можно создать с помощью нейросетей
 - Обязательно обновить ядро на сервере и клиенты
 
-## VPS 
+## Аренда VPS 
 VPS на операционной системе Linux Ubuntu 24
 
 VPS можно арендовать на сайте
@@ -26,7 +26,7 @@ https://secure.veesp.com/
 Или поискать VPS здесь
 https://hostinghub.ru/vps-search
 
-### VPS OS
+### Выбор операционной системы VPS
 
 Ваш VPS должен быть на ОС Ubuntu 24 (подойдет любая версия Ubuntu, начинающаяся с числа 24, например, 24.04)
 
