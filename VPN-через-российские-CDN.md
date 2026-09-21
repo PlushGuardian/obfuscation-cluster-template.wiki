@@ -69,7 +69,7 @@ https://www.reg.ru/domain/new/
 Создайте аккаунт в Yandex Cloud
 https://console.yandex.cloud/
 
-## HTML-файл для сайта
+## Создание HTML-файла для сайта
 
 Можно создать с помощью нейросетей.
 
