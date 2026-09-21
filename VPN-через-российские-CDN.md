@@ -33,6 +33,23 @@ https://hostinghub.ru/vps-search
 Указать ОС вашего VPS можно либо на этапе оформления заказа VPS, либо на экране управления вашим VPS в аккаунте сервиса, у которого вы приобрели VPS, например,
 https://secure.veesp.com/
 
+### Работа с VPS
+
+На сервисе https://secure.veesp.com/ есть возможность прямо с сайта открыть консоль, в которой будет установлено подключение к вашему виртуальному серверу. При попытке подключиться спрашивает login - введите root, и пароль - введите root-пароль, указанный в информации о вашем VPS на сервисе, где вы его арендовали
+
+Connect to your VPS from Ubuntu terminal
+
+Open the terminal application on your Linux desktop.
+Type the following command:
+
+**ssh username@VPS_IP_address**
+
+The default username is usually root, which is the administrator account.
+
+Example
+
+**ssh root@192.168.1.5**
+
 ## Регистрация домена
 
 [Что такое DNS](https://boicetech.com/what-is-dns-explained/)
@@ -72,16 +89,3 @@ https://console.yandex.cloud/
 ## Создание HTML-файла для сайта
 
 Можно создать с помощью нейросетей.
-
-# Connect to your VPS from Ubuntu terminal
-
-Open the terminal application on your Linux desktop.
-Type the following command:
-
-**ssh username@VPS_IP_address**
-
-The default username is usually root, which is the administrator account.
-
-Example
-
-**ssh root@192.168.1.5**
