@@ -22,14 +22,7 @@ https://github.com/ServerTechnologies/proxy-via-russian-cdn
 ## Аренда VPS 
 VPS на операционной системе Linux Ubuntu 24
 
-VPS можно арендовать на сайте
-https://fornex.com/c/ftsg5x/
-
-Или здесь
-https://landvps.ru/pricing/virtual-servers/
-
-Или здесь
-https://secure.veesp.com/
+VPS можно арендовать на следующих веб-сервисах: [Fornex](https://fornex.com/c/ftsg5x/), [Landvps](https://landvps.ru/pricing/virtual-servers/), [Veesp](https://secure.veesp.com/) и тд
 
 Или поискать VPS здесь
 https://hostinghub.ru/vps-search
