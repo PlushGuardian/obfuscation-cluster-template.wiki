@@ -321,12 +321,12 @@ certbot
 ```
       server {
               listen 80;
-              **listen 443;**
+              <b>listen 443;</b>
               server_name your_domain;
               root /var/www/your_webpage;
               index index.html;
-              **ssl_certificate /etc/letsencrypt/live/your_domain/fullchain.pem;**
-              **ssl_certificate_key /etc/letsencrypt/live/your_domain/privkey.pem;**
+              <b>ssl_certificate /etc/letsencrypt/live/your_domain/fullchain.pem;</b>
+              <b>ssl_certificate_key /etc/letsencrypt/live/your_domain/privkey.pem;</b>
       }
 ```
 
