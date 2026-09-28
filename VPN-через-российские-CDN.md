@@ -304,6 +304,11 @@ certbot
 
 Устанавливаем certbot
 
+apt install snapd -y
+snap install --classic certbot
+ln -s /snap/bin/certbot /usr/local/bin/certbot
+certbot certonly --nginx
+
 Регистрируем SSL сертификат для домена
 
 Настраиваем автоматическое продление сертификата для этого домена
