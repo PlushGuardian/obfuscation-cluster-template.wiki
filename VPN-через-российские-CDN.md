@@ -297,3 +297,47 @@ $ ls -l
 Зашла в браузере на домен проверить, что изменения работают правильно
 
 `http://your-domain:80`
+
+### Регистрируем SSL сертификат для сайта, чтобы на него можно было заходить по https
+
+certbot
+
+Устанавливаем certbot
+
+Регистрируем SSL сертификат для домена
+
+Настраиваем автоматическое продление сертификата для этого домена
+
+После создания сертификата в терминале будут написаны два пути. Их нужно будет добавить в конфиг nginx. Также их можно посмотреть по команде
+
+`$ sudo certbot certificates`
+
+Редактируем конфиг nginx
+
+`$ sudo vim /etc/nginx/nginx.conf`
+
+Добавляем три строчки
+
+```
+      server {
+              listen 80;
+              **listen 443;**
+              server_name your_domain;
+              root /var/www/your_webpage;
+              index index.html;
+              **ssl_certificate /etc/letsencrypt/live/your_domain/fullchain.pem;**
+              **ssl_certificate_key /etc/letsencrypt/live/your_domain/privkey.pem;**
+      }
+```
+
+Проверила, что конфиг корректен
+`$ sudo nginx -t`
+
+Перезагрузила nginx
+`$ sudo systemctl reload nginx`
+
+Разрешила порт 443 на ufw (нужно ли?)
+
+Зашла в браузере на домен проверить, что изменения работают правильно
+
+`https://your-domain`
