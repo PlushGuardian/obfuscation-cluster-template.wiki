@@ -318,7 +318,7 @@ certbot
 
 Добавляем три строчки
 
-```
+<pre>
       server {
               listen 80;
               <b>listen 443;</b>
@@ -328,7 +328,7 @@ certbot
               <b>ssl_certificate /etc/letsencrypt/live/your_domain/fullchain.pem;</b>
               <b>ssl_certificate_key /etc/letsencrypt/live/your_domain/privkey.pem;</b>
       }
-```
+</pre>
 
 Проверила, что конфиг корректен
 `$ sudo nginx -t`
