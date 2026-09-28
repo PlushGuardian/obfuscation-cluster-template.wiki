@@ -161,15 +161,15 @@ https://github.com/XTLS/Xray-core/releases/tag/v26.3.27
 
 ### Через SSH
 
-Заходим в терминал Ubuntu на вашем устройстве.
+1. Заходим в терминал Ubuntu на вашем устройстве.
 
-Подключаемся по SSH к конкретному порту VPS, который указали на шаге ДОПОЛНИТЬ этой инструкции.
+2. Подключаемся по SSH к конкретному порту VPS, который указали на шаге ДОПОЛНИТЬ этой инструкции.
 
-`ssh -p port_number username@vps_ip_address`
+    `ssh -p port_number username@vps_ip_address`
 
-Пример:
+    Пример:
 
-`ssh -p 555 james@192.168.1.5`
+    `ssh -p 555 james@192.168.1.5`
 
 ###  На сервисе аренды VPS
 
@@ -181,21 +181,25 @@ https://github.com/XTLS/Xray-core/releases/tag/v26.3.27
 
 ### Установка Nginx
 
-`sudo apt update && sudo apt upgrade`
+1. Обновляем пакеты Ubuntu перед установкой nginx (можете пропустить этот шаг, если уже запускали эту команду сегодня)
 
-Устанавливаем nginx
+    `$ sudo apt update && sudo apt upgrade`
 
-`$ sudo apt install nginx`
+2. Устанавливаем nginx
 
-Enable Nginx ports 80 and 443 in UFW
+    `$ sudo apt install nginx`
 
-`$ sudo ufw allow 'Nginx Full'`
+3. Разрешаем портам, которые используются nginx (по умолчанию это порты 80 и 443), проходить через firewall
 
-Open in browser to test 
+    `$ sudo ufw allow 'Nginx Full'`
 
-http://your_vps_ip:80
+4. Открываем ссылку с ip вашего сервера в браузере, чтобы проверить, корректно ли работает nginx
 
-<img width="533" height="222" alt="image" src="https://github.com/user-attachments/assets/2705974b-bfe5-4e5c-91e2-116eeb0791ac" />
+    http://your_vps_ip:80
+
+    Если вы видите подобную страницу, значит, все работает правильно.
+
+    <img width="533" height="222" alt="image" src="https://github.com/user-attachments/assets/2705974b-bfe5-4e5c-91e2-116eeb0791ac" />
 
 ### Создание веб-сайта
 
