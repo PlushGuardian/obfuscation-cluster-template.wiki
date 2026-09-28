@@ -150,7 +150,7 @@ https://github.com/XTLS/Xray-core/releases/tag/v26.3.27
 
 Подключаемся по SSH к конкретному порту VPS, который указали на шаге ДОПОЛНИТЬ этой инструкции.
 
-`ssh -p port-number username@VPS-IP-address`
+`ssh -p port_number username@vps_ip_address`
 
 Пример:
 
@@ -163,3 +163,117 @@ https://github.com/XTLS/Xray-core/releases/tag/v26.3.27
 При попытке подключиться спрашивает login - введите root, и пароль - введите root-пароль, указанный в информации о вашем VPS на сервисе, где вы его арендовали.
 
 ## Nginx
+
+### Установка Nginx
+
+`sudo apt update && sudo apt upgrade`
+
+Устанавливаем nginx
+
+`$ sudo apt install nginx`
+
+Enable Nginx ports 80 and 443 in UFW
+
+`$ sudo ufw allow 'Nginx Full'`
+
+Open in browser to test 
+
+http://your_vps_ip:80
+
+<img width="533" height="222" alt="image" src="https://github.com/user-attachments/assets/2705974b-bfe5-4e5c-91e2-116eeb0791ac" />
+
+### Создание веб-сайта
+
+Создаем директорию, в которой будут находиться файлы для нашего веб-сайта
+
+Например, выбираем путь /var/www/our-webpage
+
+<ins>**ВАЖНО!**</ins> Чтобы nginx видел файлы вашего сайта, не используйте директорию /home/user_name. Nginx располагает правами читать файлы в корне (путь /), но не способен получить доступ к файлам в директории вашего пользователя. Вы можете выбрать другой путь для вашего сайта, главное, чтобы он не использовал директорию /home/user_name (или /root для root пользователя).
+
+Создаем в директории нашего сайта файл index.html
+
+`/var/www/our-webpage$ touch index.html`
+
+Содержимое файла вы можете сделать каким угодно под себя (например, сгенерировать с помощью генеративного ИИ).
+
+`/var/www/your-webpage$ vim index.html`
+
+```
+<html lang="">
+  <!-- Text between angle brackets is an HTML tag and is not displayed.
+        Most tags, such as the HTML and /HTML tags that surround the contents of
+        a page, come in pairs; some tags, like HR, for a horizontal rule, stand
+        alone. Comments, such as the text you're reading, are not displayed when
+        the Web page is shown. The information between the HEAD and /HEAD tags is
+        not displayed. The information between the BODY and /BODY tags is displayed.-->
+  <head>
+    <title>Enter a title, displayed at the top of the window.</title>
+  </head>
+  <!-- The information between the BODY and /BODY tags is displayed.-->
+  <body>
+    <h1>Enter the main heading, usually the same as the title.</h1>
+    <p>
+      Be <b>bold</b> in stating your key points. Put them in a list:
+    </p>
+    <ul>
+      <li>The first item in your list</li>
+      <li>The second item; <i>italicize</i> key words</li>
+    </ul>
+    <p>Improve your image by including an image.</p>
+    <p>
+      <img
+        src="https://i.imgur.com/SEBww.jpg"
+        alt="A Great HTML Resource"
+      />
+    </p>
+    <p>
+      Add a link to your favorite
+      <a href="https://www.dummies.com/">Web site</a>. Break up your
+      page with a horizontal rule or two.
+    </p>
+    <hr />
+    <p>
+      Finally, link to <a href="page2.html">another page</a> in your own
+      Web site.
+    </p>
+    <!-- And add a copyright notice.-->
+    <p>&#169; Wiley Publishing, 2011</p>
+  </body>
+</html>
+```
+
+Grant read permissions to other users for this file:
+$ chmod -R a+r index.html
+
+Проверила, что у файла есть нужные разрешения
+$ ls -l
+
+### Изменение конфига Nginx
+
+Сделала бэкап конфига
+`$ sudo cp /etc/nginx/nginx.conf /etc/nginx/nginx.conf.bak`
+
+Поменяла конфиг
+
+`$ sudo vim /etc/nginx/nginx.conf`
+
+Внутрь http {} добавила 
+
+```
+      server {
+              listen 80;
+              server_name your_domain;
+              root /var/www/your_webpage;
+              index index.html;
+      }
+```
+
+Проверила, что конфиг корректен
+`$ sudo nginx -t`
+
+Перезагрузила nginx
+`$ sudo systemctl reload nginx`
+
+Зашла в браузере на домен проверить, что изменения работают правильно
+
+`http://your-domain:80`
