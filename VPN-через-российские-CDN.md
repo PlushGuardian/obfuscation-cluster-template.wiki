@@ -81,7 +81,18 @@ https://secure.veesp.com/
 
 2. Создаем дополнительный аккаунт пользователя
 
+`$ adduser username`
+
 3. Выдаем созданному пользователю root-права, чтобы он мог выполнять любые необходимые нам команды на сервере (команды, которым требуются административные права, будут начинаться со слова `sudo`)
+
+`$ usermod -aG sudo username`
+
+switch to new user
+`$ su - username`
+
+check if change is successful, for example
+
+`$ sudo ls -la /root`
 
 4. Запрещаем подключаться по SSH к root пользователю сервера
 
