@@ -200,6 +200,10 @@ http://your_vps_ip:80
 
 Содержимое файла вы можете сделать каким угодно под себя (например, сгенерировать с помощью генеративного ИИ).
 
+ПОменять vim на nano
+Управление nano
+save (ctrl+o) and exit (ctrl+x)
+
 `/var/www/your-webpage$ vim index.html`
 
 ```
