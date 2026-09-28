@@ -51,6 +51,10 @@ Example
 
 **ssh root@192.168.1.5**
 
+### Безопасность VPS
+
+ufw, ssh, смена порта ssh, создание не-root пользователя, передача ему root прав
+
 ## Регистрация домена
 
 [Что такое DNS](https://boicetech.com/what-is-dns-explained/)
