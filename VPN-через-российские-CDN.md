@@ -44,13 +44,21 @@ Connect to your VPS from Ubuntu terminal
 Open the terminal application on your Linux desktop.
 Type the following command:
 
-**ssh username@VPS_IP_address**
+`ssh username@VPS_IP_address`
 
 The default username is usually root, which is the administrator account.
 
 Example
 
-**ssh root@192.168.1.5**
+`ssh root@192.168.1.5`
+
+Чтобы подключиться к VPS по конкретному порту
+
+`ssh -p port-number username@VPS-IP-address`
+
+Example
+
+`ssh -p 555 james@192.168.1.5`
 
 ### Настройка безопасности VPS
 
