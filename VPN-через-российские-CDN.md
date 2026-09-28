@@ -93,8 +93,6 @@ https://console.yandex.cloud/
 
 ## Установка/обновление Xray-core
 
-# Инструкция
-
 Официальный сайт проекта - документация по установке
 https://xtls.github.io/en/document/install.html 
 
@@ -104,5 +102,6 @@ https://github.com/XTLS/Xray-install
 Latest Release
 https://github.com/XTLS/Xray-core/releases/tag/v26.3.27 
 
+# Инструкция
 
 ## Nginx
