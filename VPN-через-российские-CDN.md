@@ -336,9 +336,11 @@ certbot certonly --nginx
 </pre>
 
 Проверила, что конфиг корректен
+
 `$ sudo nginx -t`
 
 Перезагрузила nginx
+
 `$ sudo systemctl reload nginx`
 
 Разрешила порт 443 на ufw (нужно ли?)
