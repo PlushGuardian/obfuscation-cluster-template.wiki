@@ -91,6 +91,18 @@ https://console.yandex.cloud/
 
 Можно создать с помощью нейросетей.
 
+## Установка/обновление Xray-core
+
 # Инструкция
+
+Официальный сайт проекта - документация по установке
+https://xtls.github.io/en/document/install.html 
+
+Officially maintained Linux installation script
+https://github.com/XTLS/Xray-install 
+
+Latest Release
+https://github.com/XTLS/Xray-core/releases/tag/v26.3.27 
+
 
 ## Nginx
