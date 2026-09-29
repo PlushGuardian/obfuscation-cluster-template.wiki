@@ -200,19 +200,24 @@ https://github.com/XTLS/Xray-install
 Latest Release
 https://github.com/XTLS/Xray-core/releases/tag/v26.3.27 
 
+### Установка xray-core
 https://xtls.github.io/en/document/level-0/ch07-xray-server.html
 
 Скачали скрипт для установки xray 
-wget https://github.com/XTLS/Xray-install/raw/main/install-release.sh
+
+`$ wget https://github.com/XTLS/Xray-install/raw/main/install-release.sh`
 
 Установили xray
-sudo bash install-release.sh
+
+`$ sudo bash install-release.sh`
 
 Удалили сккрипт
-rm install-release.sh
+
+`$ rm install-release.sh`
 
 Проверили версию xray 
-xray version
+
+`$ xray version`
 
 Удостоверились, что установлена версия позже необходимой версии для того, чтобы этот метод работал
 
