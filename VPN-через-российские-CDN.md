@@ -142,7 +142,7 @@ https://console.yandex.cloud/
 
 Можно создать с помощью нейросетей.
 
-Шаблон
+Пример html-файла
 
 ```
 <!DOCTYPE html>
