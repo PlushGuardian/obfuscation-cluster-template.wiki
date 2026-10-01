@@ -247,6 +247,11 @@ https://xtls.github.io/en/document/level-0/ch07-xray-server.html
 
 ## Nginx
 
+Официальная документация https://nginx.org/en/docs/
+
+Nginx Web Server / Directory Structure https://wiki.debian.org/Nginx/DirectoryStructure?pow_referer=
+
+
 ### Установка Nginx
 
 1. Обновляем пакеты Ubuntu перед установкой nginx (можете пропустить этот шаг, если уже запускали эту команду сегодня)
