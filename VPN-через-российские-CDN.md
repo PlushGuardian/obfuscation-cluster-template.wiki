@@ -464,7 +464,29 @@ The command to test certificate issuance is as follows (This article uses ECC ce
 
 Если проверка не успешна, можем использовать ту же команду, добавив в конец --debug, чтобы подробнее прочитать о возникшей проблеме
 
-`acme.sh --issue --server letsencrypt_test -d subdomain.yourdomain.com -w /home/vpsadmin/www/webpage --keylength ec-256 --debug`
+`$ acme.sh --issue --server letsencrypt_test -d subdomain.yourdomain.com -w /home/vpsadmin/www/webpage --keylength ec-256 --debug`
+
+apply for the official certificate. The --force parameter means to manually (forcefully) update the certificate before the existing certificate expires. Although the certificate we applied for from the "Test Server" in the previous step cannot be used directly, it has not yet expired, so this parameter is needed.
+
+```
+$ acme.sh --set-default-ca --server letsencrypt
+$ acme.sh --issue -d subdomain.yourdomain.com -w /home/vpsadmin/www/webpage --keylength ec-256 --force
+```
+
+After the certificate application is complete, it needs to be installed. Install it to the specified location and reference it in the configuration file:
+
+`$ acme.sh --installcert -d subdomain.yourdomain.com --cert-file /path/to/installation/cert.crt --key-file /path/to/installation/cert.key --fullchain-file /path/to/installation/fullchain.crt --ecc`
+
+Например, мы хотим хранить файлы сертификата в папке /etc/xray/cert/your_domain, где your-domain - домен, на который вы получили сертификат
+
+
+```
+$ sudo mkdir /etc/xray/cert/your_domain
+$ acme.sh --installcert -d your_domain --cert-file /etc/xray/cert/your_domain/cert.crt --key-file /etc/xray/cert/your_domain/cert.key --fullchain-file /etc/xray/cert/your_domain/fullchain.crt --ecc
+
+```
+
+Как посмотреть пути к сертификатам? 
 
 #### Old ver
 
