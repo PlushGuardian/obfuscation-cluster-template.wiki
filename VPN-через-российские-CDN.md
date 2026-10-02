@@ -276,6 +276,31 @@ Nginx Web Server / Directory Structure https://wiki.debian.org/Nginx/DirectorySt
 
 ### Создание веб-сайта
 
+Создаем бэкап файлов 
+
+```
+$ cd /var/www/html
+/var/www/html$ cp index.nginx-debian.html index.nginx-debian.html.bak
+/var/www/html$ cp index.html index.html.bak
+```
+
+Переименовываем файл стандартной заглушки Nginx в index.html
+
+`/var/www/html$ mv index.nginx-debian.html index.html`
+
+Меняем содержимое файла index.html на html код своего сайта (пункт ДОПОЛНИТЬ этой инструкции)
+
+`/var/www/html$ nano index.html`
+
+Проверяем конфигурацию и перезагружаем nginx (тут это обязательно?)
+
+```
+$ nginx -t
+$ systemctl restart nginx
+```
+
+#### Old ver
+
 Создаем директорию, в которой будут находиться файлы для нашего веб-сайта
 
 Например, выбираем путь /var/www/our-webpage
@@ -303,6 +328,8 @@ $ chmod -R a+r index.html
 $ ls -l
 
 ### Изменение конфига Nginx
+
+#### Old ver
 
 Сделала бэкап конфига
 `$ sudo cp /etc/nginx/nginx.conf /etc/nginx/nginx.conf.bak`
