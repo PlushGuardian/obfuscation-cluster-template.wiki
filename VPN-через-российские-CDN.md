@@ -462,6 +462,10 @@ The command to test certificate issuance is as follows (This article uses ECC ce
 
 Если результат проверки успешен, продолжаем (будет зеленая надпись Cert success) (внимательно обращайте внимание на надписи красного цвета, если они есть! Значит, проверка не прошла)
 
+Если проверка не успешна, можем использовать ту же команду, добавив в конец --debug, чтобы подробнее прочитать о возникшей проблеме
+
+`acme.sh --issue --server letsencrypt_test -d subdomain.yourdomain.com -w /home/vpsadmin/www/webpage --keylength ec-256 --debug`
+
 #### Old ver
 
 certbot
