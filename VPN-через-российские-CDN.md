@@ -329,6 +329,71 @@ $ ls -l
 
 ### Изменение конфига Nginx
 
+Делаем бэкап конфига
+
+```
+$ cd /etc/nginx/sites-available
+/etc/nginx/sites-available$ cp default default.bak
+```
+
+Меняем содержимое конфига на указанный текст
+
+`/etc/nginx/sites-available$ nano default`
+
+```
+server {
+    listen 80 default_server;
+    listen [::]:80 default_server;
+    server_name _;
+
+    location /.well-known/acme-challenge/ {
+        root /var/www/html;
+    }
+
+    location / {
+        return 301 https://\$host\$request_uri;
+    }
+}
+
+server {
+    listen 443 ssl http2 default_server;
+    listen [::]:443 ssl http2 default_server;
+    server_name _;
+    ssl_certificate  $fullchainpath;
+    ssl_certificate_key  $privkeypath;
+
+    location = /health {
+        default_type application/json;
+        return 200 '{"status":"ok","service":"media-gateway","version":"4.2.1"}';
+    }
+
+    location $secretpath {
+        proxy_pass http://127.0.0.1:8080;
+        proxy_http_version 1.1;
+        proxy_set_header Host \$host;
+        proxy_set_header Connection "";
+        proxy_set_header X-Real-IP \$remote_addr;
+        proxy_set_header X-Forwarded-For \$proxy_add_x_forwarded_for;
+        proxy_buffering off;
+        proxy_request_buffering off;
+        proxy_cache off;
+        proxy_read_timeout 600s;
+        proxy_send_timeout 600s;
+        proxy_buffer_size 32k;
+        proxy_buffers 8 32k;
+        client_max_body_size 0;
+        add_header X-Accel-Buffering no always;
+        add_header Cache-Control "no-store, no-transform" always;
+        access_log /var/log/nginx/xhttp_access.log;
+    }
+
+    location / {
+        root /var/www/html;
+        index index.html;
+        try_files \$uri \$uri/ =404;
+    }
+}
+```
 #### Old ver
 
 Сделала бэкап конфига
