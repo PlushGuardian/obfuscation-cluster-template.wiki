@@ -436,6 +436,23 @@ $ sudo systemctl restart nginx
 
 ### Регистрируем SSL сертификат для сайта, чтобы на него можно было заходить по https
 
+Installing acme.sh
+
+Run the installation script
+
+`$ wget -O - https://get.acme.sh | sh`
+
+Make the acme.sh command effective
+
+`$ . .bashrc`
+
+Enable auto-upgrade for acme.sh
+
+`$ acme.sh --upgrade --auto-upgrade`
+
+
+#### Old ver
+
 certbot
 
 Устанавливаем certbot
