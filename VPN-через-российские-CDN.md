@@ -279,18 +279,17 @@ Nginx Web Server / Directory Structure https://wiki.debian.org/Nginx/DirectorySt
 Создаем бэкап файлов 
 
 ```
-$ cd /var/www/html
-/var/www/html$ cp index.nginx-debian.html index.nginx-debian.html.bak
-/var/www/html$ cp index.html index.html.bak
+$ cp /var/www/html/index.nginx-debian.html /var/www/html/index.nginx-debian.html.bak
+$ cp /var/www/html/index.html /var/www/html/index.html.bak
 ```
 
 Переименовываем файл стандартной заглушки Nginx в index.html
 
-`/var/www/html$ mv index.nginx-debian.html index.html`
+`$ mv /var/www/html/index.nginx-debian.html /var/www/html/index.html`
 
 Меняем содержимое файла index.html на html код своего сайта (пункт ДОПОЛНИТЬ этой инструкции)
 
-`/var/www/html$ nano index.html`
+`$ vim /var/www/html/index.html`
 
 Проверяем конфигурацию и перезагружаем nginx (тут это обязательно?)
 
@@ -331,14 +330,17 @@ $ ls -l
 
 Делаем бэкап конфига
 
-```
-$ cd /etc/nginx/sites-available
-/etc/nginx/sites-available$ cp default default.bak
-```
+`$ cp /etc/nginx/sites-available/default /etc/nginx/sites-available/default.bak`
 
 Меняем содержимое конфига на указанный текст
 
-`/etc/nginx/sites-available$ nano default`
+`$ vim/etc/nginx/sites-available/default`
+
+Нам необходимо поменять 
+- $fullchainpath
+- $privkeypath
+- $secretpath - доп путь нашего сайта, например https://our_domain.com/secret/path 
+- Порт 8080 на любой другой, который не занят
 
 ```
 server {
