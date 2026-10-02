@@ -279,23 +279,23 @@ Nginx Web Server / Directory Structure https://wiki.debian.org/Nginx/DirectorySt
 Создаем бэкап файлов 
 
 ```
-$ cp /var/www/html/index.nginx-debian.html /var/www/html/index.nginx-debian.html.bak
-$ cp /var/www/html/index.html /var/www/html/index.html.bak
+$ sudo cp /var/www/html/index.nginx-debian.html /var/www/html/index.nginx-debian.html.bak
+$ sudo cp /var/www/html/index.html /var/www/html/index.html.bak
 ```
 
 Переименовываем файл стандартной заглушки Nginx в index.html
 
-`$ mv /var/www/html/index.nginx-debian.html /var/www/html/index.html`
+`$ sudo mv /var/www/html/index.nginx-debian.html /var/www/html/index.html`
 
 Меняем содержимое файла index.html на html код своего сайта (пункт ДОПОЛНИТЬ этой инструкции)
 
-`$ vim /var/www/html/index.html`
+`$ sudo vim /var/www/html/index.html`
 
 Проверяем конфигурацию и перезагружаем nginx (тут это обязательно?)
 
 ```
-$ nginx -t
-$ systemctl restart nginx
+$ sudo nginx -t
+$ sudo systemctl restart nginx
 ```
 
 #### Old ver
@@ -330,11 +330,11 @@ $ ls -l
 
 Делаем бэкап конфига
 
-`$ cp /etc/nginx/sites-available/default /etc/nginx/sites-available/default.bak`
+`$ sudo cp /etc/nginx/sites-available/default /etc/nginx/sites-available/default.bak`
 
 Меняем содержимое конфига на указанный текст
 
-`$ vim /etc/nginx/sites-available/default`
+`$ sudo vim /etc/nginx/sites-available/default`
 
 Нам необходимо поменять 
 - $fullchainpath
@@ -396,6 +396,14 @@ server {
     }
 }
 ```
+
+Проверяем конфигурацию и перезагружаем nginx
+
+```
+$ sudo nginx -t
+$ sudo systemctl restart nginx
+```
+
 #### Old ver
 
 Сделала бэкап конфига
