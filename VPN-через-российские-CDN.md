@@ -460,6 +460,7 @@ The command to test certificate issuance is as follows (This article uses ECC ce
 
 `$ acme.sh --issue --server letsencrypt_test -d subdomain.yourdomain.com -w /home/vpsadmin/www/webpage --keylength ec-256`
 
+Если результат проверки успешен, продолжаем (будет зеленая надпись Cert success) (внимательно обращайте внимание на надписи красного цвета, если они есть! Значит, проверка не прошла)
 
 #### Old ver
 
