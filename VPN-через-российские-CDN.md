@@ -512,7 +512,7 @@ $ acme.sh --installcert -d your_domain --cert-file /etc/xray/cert/your_domain/ce
 Перезагрузила nginx
 `$ sudo systemctl reload nginx`
 
-Зашла в браузере на домен проверить, что изменения работают правильно
+Зашла в браузере на домен проверить, что изменения работают правильно. Важно! Тестируйте сайт в режиме инкогнито (например, режим инкогнито в Google Chrome)
 
 `https://your-domain`
 
