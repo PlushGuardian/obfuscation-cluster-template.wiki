@@ -450,6 +450,12 @@ Enable auto-upgrade for acme.sh
 
 `$ acme.sh --upgrade --auto-upgrade`
 
+Testing Certificate Issuance
+
+The command to test certificate issuance is as follows (This article uses ECC certificates as an example, because nowadays, there is really no reason not to use them)
+
+`$ acme.sh --issue --server letsencrypt_test -d subdomain.yourdomain.com -w /home/vpsadmin/www/webpage --keylength ec-256`
+
 
 #### Old ver
 
