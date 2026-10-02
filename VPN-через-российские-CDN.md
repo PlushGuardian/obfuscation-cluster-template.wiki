@@ -486,7 +486,35 @@ $ acme.sh --installcert -d your_domain --cert-file /etc/xray/cert/your_domain/ce
 
 ```
 
-Как посмотреть пути к сертификатам? 
+Как посмотреть пути к сертификатам?
+
+Указываем пути в конфиге nginx
+
+`$ vim /etc/nginx/sites-available/default` 
+
+Добавляем в конфиг 2 строчки
+
+<pre>
+      server {
+              listen 443 ssl http2 default_server;
+              listen [::]:443 ssl http2 default_server;
+
+              server_name _;
+
+              <b>ssl_certificate /etc/xray/cert/your_domain/fullchain.crt;</b>
+              <b>ssl_certificate_key /etc/xray/cert/your_domain/cert.key;</b>
+      }
+</pre>
+
+Проверила, что конфиг корректен
+`$ sudo nginx -t`
+
+Перезагрузила nginx
+`$ sudo systemctl reload nginx`
+
+Зашла в браузере на домен проверить, что изменения работают правильно
+
+`https://your-domain`
 
 #### Old ver
 
