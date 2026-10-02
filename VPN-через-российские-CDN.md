@@ -334,7 +334,7 @@ $ ls -l
 
 Меняем содержимое конфига на указанный текст
 
-`$ vim/etc/nginx/sites-available/default`
+`$ vim /etc/nginx/sites-available/default`
 
 Нам необходимо поменять 
 - $fullchainpath
