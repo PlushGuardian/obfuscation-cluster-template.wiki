@@ -300,7 +300,7 @@ $ sudo systemctl restart nginx
 
 Grant read permissions to other users for this file: 
 
-`$ chmod -R a+r /var/www/html/index.html`
+`$ sudo chmod -R a+r /var/www/html/index.html`
 
 Проверила, что у файла есть нужные разрешения 
 
