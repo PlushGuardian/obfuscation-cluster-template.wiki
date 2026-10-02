@@ -298,6 +298,14 @@ $ sudo nginx -t
 $ sudo systemctl restart nginx
 ```
 
+Grant read permissions to other users for this file: 
+
+`$ chmod -R a+r /var/www/html/index.html`
+
+Проверила, что у файла есть нужные разрешения 
+
+`$ ls -l`
+
 #### Old ver
 
 Создаем директорию, в которой будут находиться файлы для нашего веб-сайта
