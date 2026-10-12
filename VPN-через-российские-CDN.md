@@ -52,6 +52,10 @@ https://secure.veesp.com/
 
     Если видите аналогичный вывод в терминале, значит, установка не требуется.
 
+    ``` console
+   OpenSSH_10.2p1 Ubuntu-2ubuntu3.6, OpenSSL 3.5.5 27 Jan 2026
+    ```
+
     `OpenSSH_10.2p1 Ubuntu-2ubuntu3, OpenSSL 3.5.5 27 Jan 2026`
 
 2. Обновляем пакеты Ubuntu перед установкой пакета SSH
