@@ -136,7 +136,7 @@ https://www.reg.ru/domain/new/
 
 Пример html-файла
 
-```
+``` html
 <!DOCTYPE html>
 <html lang="">
   <!-- Text between angle brackets is an HTML tag and is not displayed.
