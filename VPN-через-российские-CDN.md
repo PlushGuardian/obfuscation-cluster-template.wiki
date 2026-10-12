@@ -46,13 +46,13 @@ https://secure.veesp.com/
 
 1. Проверяем, установлен ли SSH
 
-    ``` shell
+    ``` console
     user@device:~$ ssh -V
     ```
 
     Если видите аналогичный вывод в терминале, значит, установка не требуется.
 
-    ``` shell
+    ``` console
    OpenSSH_10.2p1 Ubuntu-2ubuntu3.6, OpenSSL 3.5.5 27 Jan 2026
     ```
 
