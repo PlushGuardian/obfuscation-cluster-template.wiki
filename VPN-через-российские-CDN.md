@@ -47,28 +47,38 @@ https://secure.veesp.com/
 1. Проверяем, установлен ли SSH
 
     ``` console
-    user@device:~$ ssh -V
+    clientuser@device:~$ ssh -V
     ```
 
     Если видите аналогичный вывод в терминале, значит, установка не требуется.
 
     ``` console
-   OpenSSH_10.2p1 Ubuntu-2ubuntu3.6, OpenSSL 3.5.5 27 Jan 2026
+    OpenSSH_10.2p1 Ubuntu-2ubuntu3.6, OpenSSL 3.5.5 27 Jan 2026
     ```
 
-    `OpenSSH_10.2p1 Ubuntu-2ubuntu3, OpenSSL 3.5.5 27 Jan 2026`
+2. Обновляем пакеты Ubuntu перед установкой SSH
 
-2. Обновляем пакеты Ubuntu перед установкой пакета SSH
-
-    `$ sudo apt update && sudo apt upgrade`
+    ``` console
+    clientuser@device:~$ sudo apt update && sudo apt upgrade
+    ```
 
 3. Устанавливаем SSH клиент (клиент будет отправлять запросы нашему серверу)
 
-    `$ sudo apt install openssh-client`
+    ``` console
+    clientuser@device:~$ sudo apt install openssh-client
+    ```
 
 4. Проверяем, что SSH установлен
 
-    `$ ssh -V`
+    ``` console
+    clientuser@device:~$ ssh -V
+    ```
+
+    Если видите аналогичный вывод в терминале, значит, SSH успешно установлен.
+
+    ``` console
+    OpenSSH_10.2p1 Ubuntu-2ubuntu3.6, OpenSSL 3.5.5 27 Jan 2026
+    ```
 
 ### Настройка безопасности VPS
 
