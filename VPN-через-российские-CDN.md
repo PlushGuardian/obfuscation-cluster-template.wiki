@@ -279,8 +279,8 @@ Nginx Web Server / Directory Structure https://wiki.debian.org/Nginx/DirectorySt
 
 Создаем бэкап файлов 
 
-``` console
-$ sudo cp /var/www/html/index.nginx-debian.html /var/www/html/index.nginx-debian.html.bak
+``` shell
+bro@fdf:~$ sudo cp /var/www/html/index.nginx-debian.html /var/www/html/index.nginx-debian.html.bak
 $ sudo cp /var/www/html/index.html /var/www/html/index.html.bak
 ```
 
