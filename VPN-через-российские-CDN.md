@@ -46,6 +46,8 @@ https://secure.veesp.com/
 
 1. Проверяем, установлен ли SSH
 
+    **`app.js`**
+
     ``` console
     clientuser@device:~$ ssh -V
     ```
