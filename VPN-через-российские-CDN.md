@@ -1,10 +1,5 @@
 # Ссылки на оригинальную инструкцию
 
-    ``` editorconfig
-    Port 7521
-    PermitRootLogin no
-    ```
-
 https://youtu.be/ggSyF1SVFr4?si=eA8OtTmSwnEjEEZ9
 
 https://github.com/ServerTechnologies/proxy-via-russian-cdn
