@@ -46,8 +46,8 @@ https://secure.veesp.com/
 
 1. Проверяем, установлен ли SSH
 
-    ``` console
-    clientuser@device:~$ ssh -V
+    ``` bash
+    ssh -V
     ```
 
     Если видите аналогичный вывод в терминале, значит, установка не требуется.
@@ -58,20 +58,20 @@ https://secure.veesp.com/
 
 2. Обновляем пакеты Ubuntu перед установкой SSH
 
-    ``` console
-    clientuser@device:~$ sudo apt update && sudo apt upgrade
+    ``` bash
+    sudo apt update && sudo apt upgrade
     ```
 
 3. Устанавливаем SSH клиент (клиент будет отправлять запросы нашему серверу)
 
-    ``` console
-    clientuser@device:~$ sudo apt install openssh-client
+    ``` bash
+    sudo apt install openssh-client
     ```
 
 4. Проверяем, что SSH установлен
 
-    ``` console
-    clientuser@device:~$ ssh -V
+    ``` bash
+    ssh -V
     ```
 
     Если видите аналогичный вывод в терминале, значит, SSH успешно установлен.
