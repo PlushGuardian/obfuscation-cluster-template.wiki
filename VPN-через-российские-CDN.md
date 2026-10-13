@@ -138,7 +138,7 @@ https://secure.veesp.com/
 6. Создаем файл дополнительного конфига sshd, в который мы запишем настройки, которые сделают наш сервер более защищенным
 
     ``` bash
-    SUDO? touch /etc/ssh/sshd_config.d/config_name.conf
+    sudo touch /etc/ssh/sshd_config.d/config_name.conf
     ```
 
     **Пример:**
@@ -146,7 +146,7 @@ https://secure.veesp.com/
     Мы будем использовать имя secure, но вы можете выбрать любое.
 
     ``` bash
-    SUDO? touch /etc/ssh/sshd_config.d/secure.conf
+    sudo touch /etc/ssh/sshd_config.d/secure.conf
     ```
 
 7. Заполняем файл конфига указанными строками
