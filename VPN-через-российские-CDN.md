@@ -10,8 +10,8 @@
 
 Ссылки на оригинал:
 
-- [Видео-инструкция на youtube](https://www.youtube.com/watch?v=CMccuV5Q7AE)
-- [Текстовая инструкция на github](https://github.com/ServerTechnologies/proxy-via-russian-cdn)
+- [Видео-инструкция на Youtube](https://www.youtube.com/watch?v=CMccuV5Q7AE)
+- [Текстовая инструкция на GitHub](https://github.com/ServerTechnologies/proxy-via-russian-cdn)
 
 # 1.2. Как работает этот метод обхода блокировок
 
